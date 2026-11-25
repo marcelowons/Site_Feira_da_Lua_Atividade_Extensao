@@ -1,11 +1,290 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Conheça a Feira da Lua na Rua Coberta em Capanema (PR).
+     Gastronomia, agricultura familiar, turismo e cultura às terças e sextas-feiras.">
+    <title>Feira da Lua - Capanema (PR)</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <p>Rua Coberta</p>
-</body>
-</html>
+    <!-- Link de salto para acessibilidade (navegação por teclado) -->
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Barra de Acessibilidade -->
+    <div class="barra-acessibilidade" role="region" aria-label="Ferramentas de Acessibilidade">
+        <div class="container flex-acessibilidade">
+            <span>Acessibilidade:</span>
+            <div class="botoes-acessibilidade">
+                <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button type="button" id="btn-contraste" aria-pressed="false" aria-label="Ativar ou desativar modo alto contraste">
+                    Alto Contraste</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cabeçalho e Navegação -->
+    <header class="cabecalho">
+        <div class="container">
+            <div class="logo-area">
+                <h1 style="font-size: 3rem;">Feira da Lua</h1>
+                <p class="subtitulo">Rua Coberta • Capanema - Paraná</p>
+            </div>
+            <nav aria-label="Menu Principal">
+                <ul class="menu">
+                    <li><a href="#sobre">Sobre a Feira</a></li>
+                    <li><a href="#produtos">O que você encontra lá</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#inovacao">Conectividade</a></li>
+                    <li><a href="#turismo">Como Chegar</a></li>
+                    <li><a href="#turismo-capanema">Turismo em Capanema</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main id="conteudo-principal">
+        <!-- Banner de Destaque -->
+        <section class="hero" aria-labelledby="titulo-hero">
+            <div class="container hero-grid">
+                <div class="hero-texto">
+                    <span class="badge">Grastronomia & Cultura</span>
+                    <h2 id="titulo-hero">Comercialização de Produtos da Agricultura Familiar</h2>
+                    <p>Venha prestigiar os sabores da Agricultura Familiar na Rua Coberta na Praça dos Pioneiros.</p>
+                    <div class="info-rapida" role="note">
+                        <p><strong>📅 Dias:</strong> Terças e Sextas-feiras</p>
+                        <p><strong>⏰ Horário:</strong> A partir das 16h30</p>
+                    </div>
+                    <a href="#turismo" class="btn-primario">Planeje sua Visita</a>
+                </div>
+                <div class="hero-imagem">
+                    <img src="imagens/rua-coberta-cima.jpg" alt="Vista superior da entrada da Rua Coberta em Capanema.">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre a Feira -->
+        <section id="sobre" class="secao" aria-labelledby="titulo-sobre">
+            <div class="container">
+                <h2 id="titulo-sobre">Sobre a Feira da Lua</h2>
+                <p>A Feira da Lua é mais do que um espaço de compras: é um ponto de encontro gastronômico do município.</p>
+                <p>Reunindo produtores rurais e feirantes da região, o evento fortalece a economia local, incentiva o turismo regional
+                 e oferece um ambiente acolhedor e seguro para moradores e visitantes aproveitarem o fim de tarde.</p>
+            </div>
+        </section>
+
+        <!-- Produtos Comercializados -->
+        <section id="produtos" class="secao fundo-alternativo" aria-labelledby="titulo-produtos">
+            <div class="container">
+                <h2 id="titulo-produtos">O que você encontra por lá</h2>
+                <div class="cards-grid">
+                    <article class="card">
+                        <img src="imagens/feira-movimento.jpg" class="imagem-feira-mov" alt="Interior da Rua Coberta durante a Feira da Lua.">
+                        <div class="card-conteudo">
+                            <h3>Praça de Alimentação</h3>
+                            <p>O ambiente ideal para reunir amigos e família para um lanche típico:</p>
+                            <ul>
+                                <li>Pastéis fritos na hora e salgados variados;</li>
+                                <li>Espetinhos e porções típicas de feira;</li>
+                                <li>Doces caseiros e bebidas refrescantes;</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="imagens/familia-kaiser.jpg" class="imagemKaiser" alt="Banner de produtor local.">
+                        <div class="card-conteudo">
+                            <h3>Produtos Coloniais, Frutas e Verduras</h3>
+                            <p>Alimentos frescos colhidos diretamente da Agricultura Familiar da região:</p>
+                            <ul>
+                                <li>Frutas, verduras e legumes frescos;</li>
+                                <li>Queijos artesanais, nata e derivados de leite;</li>
+                                <li>Pães caseiros, cucas, biscoitos e bolachas e embutidos;</li>
+                                <li>Opções especiais sem glúten e sem lactose.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria de Fotos -->
+        <section id="galeria" class="secao" aria-labelledby="titulo-galeria">
+            <div class="container">
+                <h2 id="titulo-galeria">Conheça o Espaço</h2>
+                <p>A Rua Coberta oferece infraestrutura completa para proteger feirantes e visitantes faça chuva ou faça sol.</p>
+                <div class="galeria-grid">
+                    <figure>
+                        <img src="imagens/rua-coberta-lateral.jpg" alt="Vista lateral da Rua Coberta na Praça dos Pioneiros em Capanema.">
+                        <figcaption>Vista lateral da Rua Coberta (2026).</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/rua-coberta-cima.jpg" alt="Vista aérea da Rua Coberta na Praça dos Pioneiros em Capanema.">
+                        <figcaption>Vista elevada da Rua Coberta.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="imagem-mapa-praca" src="imagens/mapa-praca.jpg" alt="Mapa ou vista aérea da Praça dos Pioneiros e arredores da Feira da Lua.">
+                        <figcaption>Vista de satélite da localização da feira na praça.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inclusão Digital e Conectividade -->
+        <section id="inovacao" class="secao fundo-destaque" aria-labelledby="titulo-inovacao">
+            <div class="container">
+                <h2 id="titulo-inovacao">Inovação Digital</h2>
+                <p>A Feira da Lua e a Inovação tecnológica: Com a consolidação do <strong>PIX</strong> e o uso de terminais de cartão
+                 sem fio (POS), o acesso a uma conexão de internet tornou-se uma infraestrutura essencial de trabalho.</p>
+                <div class="pilares-grid">
+                    <div class="pilar">
+                        <h3>💳 Pagamento Facilitado</h3>
+                        <p>O acesso a redes sem fio (WI-FI) viabiliza pagamentos com o smartphone de forma rápida e segura
+                         via PIX ou cartões.</p>
+                    </div>
+                    <div class="pilar">
+                        <h3>🧾 Empreendorismo</h3>
+                        <p>Tecnologias digitais que viabilizam uma gestão moderna aos pequenos empreendedores.</p>
+                    </div>
+                    <div class="pilar">
+                        <h3>📱 Inclusão Digital</h3>
+                        <p>Divulgação em tempo real nas redes sociais, fortalecendo o turismo e a economia de Capanema.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Turismo e Localização -->
+        <section id="turismo" class="secao" aria-labelledby="titulo-turismo">
+            <div class="container">
+                <div class="turismo-grid">
+                    <div class="turismo-info">
+                        <h2 id="titulo-turismo">Localização</h2>
+                        <p>Capanema, conhecida como a <em>Terra do Melado</em> e local de visita ao Parque Nacional do Iguaçu, convida você a incluir a Feira da Lua no seu roteiro turístico.</p>
+                        <address>
+                            <strong>Endereço:</strong><br>
+                            Rua Coberta - Praça dos Pioneiros<br>
+                            Av. Independência, Centro - Capanema, PR<br>
+                            CEP: 85760-000
+                        </address>
+                        <p class="dica-turista"><strong>Dica para turismo:</strong> Aproveite e visite a
+                         Praça dos Pioneiros.</p>
+                    </div>
+                    <div class="map-responsive">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4265.644213460076!2d-53.811943823850775!3d-25.66915664239813!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f12361f622b3d1%3A0xea49ee53464403e6!2sFeira%20da%20Lua!5e1!3m2!1spt-BR!2sbr!4v1795486547299!5m2!1spt-BR!2sbr" 
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+                <div class="galeria-grid">
+                    <figure>
+                        <img src="imagens/vista-aerea.jpg" style="width: 100%; height: auto;" alt="Vista aérea da Praça dos Pioneiros.">
+                        <figcaption>Vista aérea da Praça dos Pioneiros.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/vista-aerea-2.jpg" style="width: 100%; height: auto;" alt="Vista aérea da Praça dos Pioneiros.">
+                        <figcaption>Vista aérea da Praça dos Pioneiros.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portal Oficial de Turismo -->
+        <section id="turismo-capanema" class="secao fundo-alternativo" aria-labelledby="titulo-turismo-capanema">
+            <div class="container turismo-capanema-grid">
+                <div class="turismo-capanema-info">
+                    <h2 id="titulo-turismo-capanema">Explore Capanema</h2>
+                    <p>Descubra os atrativos naturais, culturais e gastronômicos do município no portal oficial de Turismo de Capanema.</p>
+                    <a href="https://turismo.capanema.pr.gov.br/" class="btn-primario" target="_blank" rel="noopener noreferrer" aria-label="Acessar o portal oficial de turismo de Capanema (abre em nova aba)">
+                        Conhecer o site de Turismo de Capanema ↗
+                    </a>
+                </div>
+                <figure class="turismo-capanema-imagem">
+                    <img src="imagens/turismo.jpg" alt="Atrativos turísticos de Capanema">
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape" role="contentinfo">
+        <div class="container rodape-grid">
+            <!-- Coluna 1: Identidade e Propósito -->
+            <div class="rodape-coluna">
+                <h2 class="rodape-titulo">Feira da Lua</h2>
+                <p>Tradição, gastronomia e agricultura familiar em Capanema (PR). Um espaço de convivência comunitária
+                 e valorização do produtor local.</p>
+                <p class="rodape-selo">🌱 Apoie a Agricultura Familiar e o Turismo Regional</p>
+            </div>
+
+            <!-- Coluna 2: Navegação Rápida -->
+            <div class="rodape-coluna">
+                <h3 class="rodape-subtitulo">Navegação Rápida</h3>
+                <nav aria-label="Menu do Rodapé">
+                    <ul class="rodape-lista">
+                        <li><a href="#sobre">Sobre a Feira</a></li>
+                        <li><a href="#produtos">Hortifrúti e Gastronomia</a></li>
+                        <li><a href="#galeria">Galeria da Rua Coberta</a></li>
+                        <li><a href="#inovacao">Conectividade e PIX</a></li>
+                        <li><a href="https://turismo.capanema.pr.gov.br/" style="text-decoration: underline;" target="_blank" rel="noopener noreferrer"><strong>Turismo em Capanema</strong></a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- Coluna 3: Horários e Localização -->
+            <div class="rodape-coluna">
+                <h3 class="rodape-subtitulo">Visite a Feira</h3>
+                <ul class="rodape-info">
+                    <li><strong>📅 Dias:</strong> Terças e Sextas-feiras</li>
+                    <li><strong>⏰ Horário:</strong> A partir das 16h30</li>
+                    <li><strong>📍 Local:</strong> Rua Coberta — Praça dos Pioneiros (Av. Independência, Centro, Capanema - PR)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Barra Inferior e Voltar ao Topo -->
+        <div class="rodape-inferior">
+            <div class="container flex-rodape-inferior">
+                <p>2026 - Feira da Lua de Capanema - PR. Promovendo o turismo e a Agricultura Familiar em Capanema.</p>
+                <a href="#conteudo-principal" class="voltar-topo" aria-label="Voltar ao início do conteúdo principal">Voltar ao topo ↑</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnAumentar = document.getElementById('btn-aumentar-fonte');
+            const btnDiminuir = document.getElementById('btn-diminuir-fonte');
+            const btnContraste = document.getElementById('btn-contraste');
+            const htmlElement = document.documentElement;
+
+            let tamanhoFonteAtual = 100;
+
+            if (btnAumentar) {
+                btnAumentar.addEventListener('click', () => {
+                    if (tamanhoFonteAtual < 150) {
+                        tamanhoFonteAtual += 10;
+                        htmlElement.style.fontSize = tamanhoFonteAtual + '%';
+                    }
+                });
+            }
+
+            if (btnDiminuir) {
+                btnDiminuir.addEventListener('click', () => {
+                    if (tamanhoFonteAtual > 80) {
+                        tamanhoFonteAtual -= 10;
+                        htmlElement.style.fontSize = tamanhoFonteAtual + '%';
+                    }
+                });
+            }
+
+            if (btnContraste) {
+                btnContraste.addEventListener('click', () => {
+                    document.body.classList.toggle('alto-contraste');
+                    const ativado = document.body.classList.contains('alto-contraste');
+                    btnContraste.setAttribute('aria-pressed', ativado);
+                });
+            }
+        });
+    </script>
+
+                
