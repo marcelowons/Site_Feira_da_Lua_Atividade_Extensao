@@ -126,6 +126,48 @@ body.alto-contraste .botoes-acessibilidade button {
     gap: 15px;
 }
 
+.cabecalho-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.seletor-idiomas {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    order: 3;
+}
+
+.cabecalho nav {
+    order: 2;
+}
+
+.seletor-idiomas a {
+    min-width: 38px;
+    padding: 7px 8px;
+    color: var(--cor-texto-claro);
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 4px;
+}
+
+.seletor-idiomas a:hover,
+.seletor-idiomas a.ativo {
+    background-color: var(--cor-texto-claro);
+    color: var(--cor-primaria);
+}
+
+.cabecalho-imagem {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border: 3px solid var(--cor-texto-claro);
+    border-radius: 50%;
+}
+
 .logo-area h1 {
     font-size: 2rem;
     line-height: 1.2;
