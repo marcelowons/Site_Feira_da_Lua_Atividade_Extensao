@@ -384,6 +384,12 @@ figure img {
     margin-top: 25px;
 }
 
+.wifi-galeria figure {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
 .wifi-galeria img {
     display: block;
     width: 100%;
