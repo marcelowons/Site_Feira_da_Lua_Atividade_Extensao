@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a equipe da Feira da Lua de Capanema.">
+    <title>Contato - Feira da Lua</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <div class="barra-acessibilidade" role="region" aria-label="Ferramentas de Acessibilidade">
+        <div class="container flex-acessibilidade">
+            <span>Acessibilidade:</span>
+            <div class="botoes-acessibilidade">
+                <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button type="button" id="btn-contraste" aria-pressed="false" aria-label="Ativar ou desativar modo alto contraste">Alto Contraste</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="cabecalho">
+        <div class="container">
+            <div class="cabecalho-brand">
+                <img class="cabecalho-imagem" src="imagens/feira-da-lua.jpg" alt="Feira da Lua em Capanema">
+                <div class="logo-area">
+                    <h1 style="font-size: 3rem;">Feira da Lua</h1>
+                    <p class="subtitulo">Rua Coberta • Capanema - Paraná</p>
+                </div>
+            </div>
+            <nav aria-label="Menu Principal">
+                <ul class="menu">
+                    <li><a href="index.html">Página Inicial</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="secao" aria-labelledby="titulo-contato">
+            <div class="container">
+                <h2 id="titulo-contato">Desenvolvedores</h2>
+                <p>Site Web desenvolvido pelos acadêmicos do curso de Tecnologia em Sistemas para Internet do 
+                    Instituto Federal de Educação, Ciência e Tecnologia do Paraná (IFPR) Campus Capanema.</p>
+                <p>Projeto desenvolvido como parte da atividade de curriculização da extensão da disciplina <b>Construção de Páginas Web I</b>.</p>
+                <p>Para mais informações sobre o curso, acesse o site do IFPR.</p>
+                    <a href="https://ifpr.edu.br/capanema/nossos-cursos/graduacao/tecnologia-em-sistemas-para-internet/" class="btn-primario" 
+                    target="_blank" rel="noopener noreferrer">Tecnologia em Sistemas para Internet ↗</a>
+                <div class="cards-grid">
+                    <article class="card">
+                        <div class="card-conteudo">
+                            <h3>Ana Laura Kobs</h3>
+                            <p><a href="mailto:anakobs00@gmail.com">anakobs00@gmail.com</a></p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-conteudo">
+                            <h3>Marcelo Ricardo Francieli Wons</h3>
+                            <p><a href="mailto:marcelowons@gmail.com">marcelowons@gmail.com</a></p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-conteudo">
+                            <h3>Orestes Ricardo Escher</h3>
+                            <p><a href="mailto:tsi.orestes@gmail.com">tsi.orestes@gmail.com</a></p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-conteudo">
+                            <h3>Pedro Afonso Escher Sott</h3>
+                            <p><a href="mailto:pedroafonsocapanema@gmail.com">pedroafonsocapanema@gmail.com</a></p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape" role="contentinfo">
+        <div class="container rodape-grid">
+            <div class="rodape-coluna">
+                <h2 class="rodape-titulo">Feira da Lua</h2>
+                <p>Tradição, gastronomia e agricultura familiar em Capanema (PR).</p>
+            </div>
+            <div class="rodape-coluna">
+                <h3 class="rodape-subtitulo">Navegação</h3>
+                <ul class="rodape-lista">
+                    <li><a href="index.html">Página Inicial</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="rodape-inferior">
+            <div class="container flex-rodape-inferior">
+                <p>Feira da Lua de Capanema - PR.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            let tamanhoFonteAtual = 100;
+            const htmlElement = document.documentElement;
+            document.getElementById('btn-aumentar-fonte').addEventListener('click', () => {
+                if (tamanhoFonteAtual < 150) {
+                    tamanhoFonteAtual += 10;
+                    htmlElement.style.fontSize = tamanhoFonteAtual + '%';
+                }
+            });
+            document.getElementById('btn-diminuir-fonte').addEventListener('click', () => {
+                if (tamanhoFonteAtual > 80) {
+                    tamanhoFonteAtual -= 10;
+                    htmlElement.style.fontSize = tamanhoFonteAtual + '%';
+                }
+            });
+            document.getElementById('btn-contraste').addEventListener('click', (event) => {
+                document.body.classList.toggle('alto-contraste');
+                event.currentTarget.setAttribute('aria-pressed', document.body.classList.contains('alto-contraste'));
+            });
+        });
+    </script>
+</body>
+</html>
