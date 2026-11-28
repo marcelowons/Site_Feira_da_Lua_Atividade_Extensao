@@ -377,6 +377,19 @@ figure img {
     background-color: #e5e7eb;
 }
 
+.wifi-galeria {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.wifi-galeria img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 figcaption {
     padding: 12px 15px;
     font-size: 0.95rem;

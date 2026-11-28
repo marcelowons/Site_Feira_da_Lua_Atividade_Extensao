@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira os mapas de sinal e cobertura Wi-Fi da Feira da Lua em Capanema.">
+    <title>Cobertura Wi-Fi - Feira da Lua</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <div class="barra-acessibilidade" role="region" aria-label="Ferramentas de Acessibilidade">
+        <div class="container flex-acessibilidade">
+            <span>Acessibilidade:</span>
+            <div class="botoes-acessibilidade">
+                <button type="button" id="btn-aumentar-fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button type="button" id="btn-diminuir-fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button type="button" id="btn-contraste" aria-pressed="false" aria-label="Ativar ou desativar modo alto contraste">Alto Contraste</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="cabecalho">
+        <div class="container">
+            <div class="cabecalho-brand">
+                <img class="cabecalho-imagem" src="imagens/feira-da-lua.jpg" alt="Feira da Lua em Capanema">
+                <div class="logo-area">
+                    <h1 style="font-size: 3rem;">Feira da Lua</h1>
+                    <p class="subtitulo">Rua Coberta • Capanema - Paraná</p>
+                </div>
+            </div>
+            <nav aria-label="Menu Principal">
+                <ul class="menu">
+                    <li><a href="index.html">Página Inicial</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="secao" aria-labelledby="titulo-wifi">
+            <div class="container">
+                <h2 id="titulo-wifi">Sinal Wi-Fi na Praça dos Pioneiros</h2>
+                <p>Confira os mapas com os pontos de medição do sinal e a representação da intensidade da cobertura Wi-Fi na região da Feira da Lua.</p>
+                <div class="wifi-galeria">
+                    <figure>
+                        <img src="imagens/mapa-praca.jpg" alt="Vista aérea da Praça dos Pioneiros com a localização da Feira da Lua.">
+                        <figcaption>Localização da Feira da Lua na Praça dos Pioneiros.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/sinal-wi-fi.png" alt="Mapa da Praça dos Pioneiros com pontos de medição e níveis percentuais de sinal Wi-Fi.">
+                        <figcaption>Pontos de medição e níveis de sinal Wi-Fi.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/mapa-de-calor-wi-fi.png" alt="Mapa de calor mostrando a intensidade do sinal Wi-Fi na Praça dos Pioneiros, de fraca em vermelho a forte em verde.">
+                        <figcaption>Mapa de calor da intensidade do sinal Wi-Fi.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape" role="contentinfo">
+        <div class="container rodape-grid">
+            <div class="rodape-coluna">
+                <h2 class="rodape-titulo">Feira da Lua</h2>
+                <p>Tradição, gastronomia e agricultura familiar em Capanema (PR).</p>
+            </div>
+            <div class="rodape-coluna">
+                <h3 class="rodape-subtitulo">Navegação</h3>
+                <ul class="rodape-lista">
+                    <li><a href="index.html">Página Inicial</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="rodape-inferior">
+            <div class="container flex-rodape-inferior">
+                <p>Feira da Lua de Capanema - PR.</p>
+                <a href="#conteudo-principal" class="voltar-topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            let tamanhoFonteAtual = 100;
+            const htmlElement = document.documentElement;
+            document.getElementById('btn-aumentar-fonte').addEventListener('click', () => {
+                if (tamanhoFonteAtual < 150) {
+                    tamanhoFonteAtual += 10;
+                    htmlElement.style.fontSize = tamanhoFonteAtual + '%';
+                }
+            });
+            document.getElementById('btn-diminuir-fonte').addEventListener('click', () => {
+                if (tamanhoFonteAtual > 80) {
+                    tamanhoFonteAtual -= 10;
+                    htmlElement.style.fontSize = tamanhoFonteAtual + '%';
+                }
+            });
+            document.getElementById('btn-contraste').addEventListener('click', (event) => {
+                document.body.classList.toggle('alto-contraste');
+                event.currentTarget.setAttribute('aria-pressed', document.body.classList.contains('alto-contraste'));
+            });
+        });
+    </script>
+</body>
+</html>
