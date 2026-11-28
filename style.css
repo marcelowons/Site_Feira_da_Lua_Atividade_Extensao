@@ -182,6 +182,7 @@ body.alto-contraste .botoes-acessibilidade button {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
 }
 
