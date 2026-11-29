@@ -664,20 +664,34 @@ body.alto-contraste .rodape-inferior {
 }
 
 .voltar-topo {
-    color: #ffffff;
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 999;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
     text-decoration: none;
     font-weight: bold;
-    padding: 6px 12px;
-    border: 1px solid #4b5563;
-    border-radius: 4px;
+    padding: 10px 16px;
+    border: 1px solid var(--cor-texto-claro);
+    border-radius: 999px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
 }
 
 .voltar-topo:hover {
-    background-color: #1f2937;
+    background-color: var(--cor-secundaria);
     text-decoration: underline;
 }
 
 body.alto-contraste .voltar-topo {
+    background-color: #000000;
     color: #ffff00;
     border-color: #ffff00;
+}
+
+@media (max-width: 480px) {
+    .voltar-topo {
+        right: 16px;
+        bottom: 16px;
+    }
 }
