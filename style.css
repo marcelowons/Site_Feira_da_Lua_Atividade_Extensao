@@ -678,6 +678,10 @@ body.alto-contraste .rodape-inferior {
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
 }
 
+.voltar-topo-seta {
+    font-size: 1.3em;
+}
+
 .voltar-topo:hover {
     background-color: var(--cor-secundaria);
     text-decoration: underline;
